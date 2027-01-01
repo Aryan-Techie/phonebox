@@ -104,7 +104,8 @@ Every page is a 12 × 6 grid. Start a page from one of the 36 templates (or from
 | <img src="screenshots/nightstand.png" alt="Nightstand"> | <img src="screenshots/deepwork.png" alt="Deep work"> |
 
 More templates: **Clock**, **Focus** (pomodoro + note), **Calm** (breathing), **DevOps** (command widgets) and
-**Weekend** (forecast, music, moon, analog clock, quote).
+**Weekend** (forecast, music, moon, analog clock, quote). The line under the templates leads to pages by other people,
+the [community add-ons](COMMUNITY-ADDONS.md); PhoneBox doesn't check those.
 
 **Getting around.** Swipe; press the phone's **volume keys** to flip pages; tap the page dots (or long-press an empty
 spot) for an overview of all pages and jump straight to one. Webhooks and rules can switch pages too; they count down
